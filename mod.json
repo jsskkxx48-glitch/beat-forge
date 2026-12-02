@@ -1,0 +1,63 @@
+{
+    "$schema": "https://raw.githubusercontent.com/geode-sdk/geode/main/schemas/mod.schema.json",
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "beatforge.audio-level-gen",
+    "name": "BeatForge - Audio Level Generator",
+    "version": "v1.0.0",
+    "developer": "BeatForge",
+    "description": "Automatically generates modern, decorated, beat-synced Geometry Dash levels directly from music and audio files.",
+    "tags": [
+        "editor",
+        "enhancement",
+        "utility"
+    ],
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "settings": {
+        "default-theme": {
+            "name": "Default Visual Theme",
+            "description": "Initial modern decoration theme selected when opening BeatForge.",
+            "type": "string",
+            "default": "Neon Glow",
+            "one-of": [
+                "Modern Minimal",
+                "Neon Glow",
+                "Synthwave",
+                "Tech / Cyber"
+            ]
+        },
+        "default-difficulty": {
+            "name": "Default Difficulty",
+            "description": "Initial gameplay difficulty selected when opening BeatForge.",
+            "type": "string",
+            "default": "Normal",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Insane"
+            ]
+        },
+        "max-duration-seconds": {
+            "name": "Max Song Duration (sec)",
+            "description": "Maximum audio length to generate by default (0 = full song, capped at 180s to keep object counts smooth).",
+            "type": "int",
+            "default": 60,
+            "min": 15,
+            "max": 180
+        },
+        "enable-move-fx": {
+            "name": "Enable Move & Pulse FX",
+            "description": "Adds smooth entrance Move triggers, bass Shake triggers, and beat-synced color Pulses.",
+            "type": "bool",
+            "default": true
+        }
+    }
+}
